@@ -1,7 +1,7 @@
 > **[【📖 English README doc】](README.md)**
 > **[【📖 简体中文 README 文档】](README.zh-cn.md)**
 
-# MikuStage for Codex Pets
+# 🎤 MikuStage for Codex Pets
 
 MikuStage is a fan-made pixel-art Codex pet based on the supplied Hatsune Miku character references. It preserves her long cyan-teal twin tails, headset, classic stage outfit, detached sleeves, boots, and visible `01` shoulder marking.
 
@@ -11,7 +11,7 @@ MikuStage is a fan-made pixel-art Codex pet based on the supplied Hatsune Miku c
 
 ![MikuStage Codex Pets spritesheet](pets/mikustage/spritesheet.webp)
 
-## Features
+## ✨ Features
 
 - Codex Pets sprite format v2
 - 8 columns by 11 rows with `192x208` cells
@@ -19,9 +19,9 @@ MikuStage is a fan-made pixel-art Codex pet based on the supplied Hatsune Miku c
 - 16 clockwise look directions
 - Deterministic atlas, transparency, blind-direction, continuity, and visual QA artifacts
 
-## Install
+## 📦 Install
 
-### PowerShell
+### 💻 PowerShell
 
 Run this command from the repository root:
 
@@ -31,7 +31,7 @@ New-Item -ItemType Directory -Force -Path $target | Out-Null
 Copy-Item -Force 'pets\mikustage\pet.json', 'pets\mikustage\spritesheet.webp' -Destination $target
 ```
 
-### Manual installation
+### 🛠️ Manual installation
 
 Copy the complete `pets\mikustage` directory to:
 
@@ -48,7 +48,7 @@ The installed directory must contain both files:
 
 Open **Settings > Pets**, select **Refresh**, and choose **MikuStage**. Wake it with `/pet` or the **Wake Pet** command if needed. Custom pets are stored locally and do not automatically sync to the web app.
 
-## Uninstall
+## 🗑️ Uninstall
 
 Close Codex and remove:
 
@@ -56,7 +56,7 @@ Close Codex and remove:
 %USERPROFILE%\.codex\pets\mikustage
 ```
 
-## Repository layout
+## 🗂️ Repository layout
 
 ```text
 .
@@ -76,6 +76,6 @@ Close Codex and remove:
 
 The `tmp/` directory and `.venv/` are intentionally excluded from version control. Keep API keys and relay configuration only under `tmp/private/`; never commit them.
 
-## Validation
+## ✅ Validation
 
 The packaged WebP is RGBA, exactly `1536x2288`, and declares `spriteVersionNumber: 2`. Deterministic v2 validation, chroma cleanup, three isolated blind-direction reviews, labeled direction semantics, continuity metrics, and final visual QA are retained under `docs/qa/`.
