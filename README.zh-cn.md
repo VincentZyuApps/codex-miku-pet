@@ -60,18 +60,45 @@ Copy-Item -Force 'pets\mikustage\pet.json', 'pets\mikustage\spritesheet.webp' -D
 
 ```text
 .
-|-- pets/
-|   `-- mikustage/
-|       |-- pet.json
-|       `-- spritesheet.webp
-|-- docs/
-|   |-- assets/
-|   |   `-- mikustage-canonical.png
-|   `-- qa/
-|-- .gitattributes
-|-- .gitignore
-|-- README.md
-`-- README.zh-cn.md
+├─ .gitattributes
+├─ .gitignore
+├─ README.md
+├─ README.zh-cn.md
+├─ pets/
+│  └─ mikustage/
+│     ├─ pet.json
+│     └─ spritesheet.webp
+└─ docs/
+   ├─ assets/
+   │  └─ mikustage-canonical.png
+   └─ qa/
+      ├─ chroma-despill-extended.json
+      ├─ contact-sheet-extended.png
+      ├─ direction-blind-pairs.png
+      ├─ direction-blind-validation.json
+      ├─ direction-blind-verdicts-1.json
+      ├─ direction-blind-verdicts-2.json
+      ├─ direction-blind-verdicts-3.json
+      ├─ direction-blind-verdicts.json
+      ├─ direction-semantics.json
+      ├─ final-visual-qa.txt
+      ├─ look-continuity.json
+      ├─ look-directions.png
+      ├─ look-mechanics.md
+      ├─ previews/
+      │  ├─ failed.gif
+      │  ├─ idle.gif
+      │  ├─ jumping.gif
+      │  ├─ review.gif
+      │  ├─ running-left.gif
+      │  ├─ running-right.gif
+      │  ├─ running.gif
+      │  ├─ waiting.gif
+      │  └─ waving.gif
+      ├─ repository-validation.json
+      ├─ review.json
+      ├─ standard-visual-qa.txt
+      └─ validation-extended.json
 ```
 
 `tmp/` 目录和 `.venv/` 已有意从版本控制中排除喵。请仅将 API 密钥与中转配置保存在 `tmp/private/` 下，切勿提交这些文件喵。

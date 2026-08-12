@@ -60,18 +60,45 @@ Close Codex and remove:
 
 ```text
 .
-|-- pets/
-|   `-- mikustage/
-|       |-- pet.json
-|       `-- spritesheet.webp
-|-- docs/
-|   |-- assets/
-|   |   `-- mikustage-canonical.png
-|   `-- qa/
-|-- .gitattributes
-|-- .gitignore
-|-- README.md
-`-- README.zh-cn.md
+├─ .gitattributes
+├─ .gitignore
+├─ README.md
+├─ README.zh-cn.md
+├─ pets/
+│  └─ mikustage/
+│     ├─ pet.json
+│     └─ spritesheet.webp
+└─ docs/
+   ├─ assets/
+   │  └─ mikustage-canonical.png
+   └─ qa/
+      ├─ chroma-despill-extended.json
+      ├─ contact-sheet-extended.png
+      ├─ direction-blind-pairs.png
+      ├─ direction-blind-validation.json
+      ├─ direction-blind-verdicts-1.json
+      ├─ direction-blind-verdicts-2.json
+      ├─ direction-blind-verdicts-3.json
+      ├─ direction-blind-verdicts.json
+      ├─ direction-semantics.json
+      ├─ final-visual-qa.txt
+      ├─ look-continuity.json
+      ├─ look-directions.png
+      ├─ look-mechanics.md
+      ├─ previews/
+      │  ├─ failed.gif
+      │  ├─ idle.gif
+      │  ├─ jumping.gif
+      │  ├─ review.gif
+      │  ├─ running-left.gif
+      │  ├─ running-right.gif
+      │  ├─ running.gif
+      │  ├─ waiting.gif
+      │  └─ waving.gif
+      ├─ repository-validation.json
+      ├─ review.json
+      ├─ standard-visual-qa.txt
+      └─ validation-extended.json
 ```
 
 The `tmp/` directory and `.venv/` are intentionally excluded from version control. Keep API keys and relay configuration only under `tmp/private/`; never commit them.
