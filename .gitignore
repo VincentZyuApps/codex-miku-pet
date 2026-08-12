@@ -1,0 +1,36 @@
+# Local Python environment and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local secrets and environment files
+tmp/private/
+APIKEY.txt
+*.key
+.env
+.env.*
+!.env.example
+
+# Temporary work, downloads, and logs
+tmp/*
+!tmp/.gitkeep
+*.log
+*.tmp
+*.temp
+*.bak
+.cache/
+.uv-cache/
+
+# Editors and operating systems
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini

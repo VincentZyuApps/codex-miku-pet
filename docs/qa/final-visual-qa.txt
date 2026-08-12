@@ -1,0 +1,6 @@
+visual_qa=pass
+qa_note=All rows preserve the same Hatsune Miku pixel identity and show correct, unclipped animation semantics without visible popping or forbidden effects.
+direction_semantics=000 pass; 022.5 pass; 045 pass; 067.5 pass; 090 pass; 112.5 warning; 135 pass; 157.5 warning; 180 pass; 202.5 pass; 225 pass; 247.5 pass; 270 pass; 292.5 warning; 315 pass; 337.5 pass
+review_warnings=Accepted blind uncertainty at 112.5 vertical, 157.5 horizontal, and 292.5 vertical because labeled quadrants remain clear; accepted continuity metrics at 157.5->180, 270->292.5, and 337.5->000 because the loop shows no visible snap, scale pop, identity change, broken tail, or reversal.
+repair_rows=none
+repair_notes=none

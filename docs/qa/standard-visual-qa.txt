@@ -1,0 +1,4 @@
+standard_visual_qa=pass
+qa_note=All nine standard rows keep a stable Hatsune Miku pixel identity, clean boundaries, complete motion loops, correct directional gait, distinct waiting/working/review semantics, and no visible size or baseline jumps.
+repair_rows=none
+repair_notes=none

@@ -1,0 +1,7 @@
+{
+  "id": "mikustage",
+  "displayName": "MikuStage",
+  "description": "A faithful chibi pixel pet based on the supplied Hatsune Miku references, preserving her classic stage outfit and long cyan-teal twin tails.",
+  "spriteVersionNumber": 2,
+  "spritesheetPath": "spritesheet.webp"
+}
