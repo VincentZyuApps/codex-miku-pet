@@ -10,3 +10,7 @@
 *.jpeg binary
 *.ico binary
 *.zip binary
+
+# Include metadata and documentation in GitHub Linguist language statistics.
+*.json linguist-language=JSON linguist-detectable=true linguist-documentation=false
+*.md linguist-language=Markdown linguist-detectable=true linguist-documentation=false

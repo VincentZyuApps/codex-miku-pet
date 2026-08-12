@@ -1,3 +1,6 @@
+> **[【📖 English README doc】](README.md)**
+> **[【📖 简体中文 README 文档】](README.zh-cn.md)**
+
 # MikuStage for Codex Pets
 
 MikuStage is a fan-made pixel-art Codex pet based on the supplied Hatsune Miku character references. It preserves her long cyan-teal twin tails, headset, classic stage outfit, detached sleeves, boots, and visible `01` shoulder marking.
@@ -67,7 +70,8 @@ Close Codex and remove:
 |   `-- qa/
 |-- .gitattributes
 |-- .gitignore
-`-- README.md
+|-- README.md
+`-- README.zh-cn.md
 ```
 
 The `tmp/` directory and `.venv/` are intentionally excluded from version control. Keep API keys and relay configuration only under `tmp/private/`; never commit them.
