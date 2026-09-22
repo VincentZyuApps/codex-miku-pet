@@ -11,19 +11,21 @@ MikuStage is a fan-made pixel-art Codex pet based on the supplied Hatsune Miku c
 
 ![MikuStage Codex Pets spritesheet](pets/mikustage/spritesheet.webp)
 
+![MikuStage running in Codex](docs/images/preview/preview.png)
+
 ## ✨ Features
 
 - Codex Pets sprite format v2
 - 8 columns by 11 rows with `192x208` cells
 - Idle, right/left movement, waving, jumping, failed, waiting, working, and review animations
 - 16 clockwise look directions
-- Deterministic atlas, transparency, blind-direction, continuity, and visual QA artifacts
+- Validated RGBA spritesheet with complete animation and look-direction coverage
 
 ## 📦 Install
 
-### 💻 PowerShell
+### Windows (PowerShell)
 
-Run this command from the repository root:
+Run from the repository root:
 
 ```powershell
 $target = Join-Path $env:USERPROFILE '.codex\pets\mikustage'
@@ -31,22 +33,29 @@ New-Item -ItemType Directory -Force -Path $target | Out-Null
 Copy-Item -Force 'pets\mikustage\pet.json', 'pets\mikustage\spritesheet.webp' -Destination $target
 ```
 
-### 🛠️ Manual installation
+### macOS (Terminal)
 
-Copy the complete `pets\mikustage` directory to:
+Run from the repository root:
 
-```text
-%USERPROFILE%\.codex\pets\mikustage
+```bash
+target="$HOME/.codex/pets/mikustage"
+mkdir -p "$target"
+cp pets/mikustage/pet.json pets/mikustage/spritesheet.webp "$target/"
 ```
 
-The installed directory must contain both files:
+### Linux (Terminal)
 
-```text
-%USERPROFILE%\.codex\pets\mikustage\pet.json
-%USERPROFILE%\.codex\pets\mikustage\spritesheet.webp
+Run the same POSIX-shell command from the repository root:
+
+```bash
+target="$HOME/.codex/pets/mikustage"
+mkdir -p "$target"
+cp pets/mikustage/pet.json pets/mikustage/spritesheet.webp "$target/"
 ```
 
-Open **Settings > Pets**, select **Refresh**, and choose **MikuStage**. Wake it with `/pet` or the **Wake Pet** command if needed. Custom pets are stored locally and do not automatically sync to the web app.
+### Choose MikuStage
+
+On macOS or Windows, open **Settings > Pets**, select **Refresh**, then choose **MikuStage**. Use `/pet` or **Show pet** when needed. On Linux, start an interactive Codex CLI session and run `/pets mikustage`. Terminal pets require Kitty graphics or Sixel support and are unavailable in tmux and Zellij. Custom pets stay local and do not automatically sync to ChatGPT web.
 
 ## 🗑️ Uninstall
 
@@ -71,38 +80,13 @@ Close Codex and remove:
 └─ docs/
    ├─ assets/
    │  └─ mikustage-canonical.png
-   └─ qa/
-      ├─ chroma-despill-extended.json
-      ├─ contact-sheet-extended.png
-      ├─ direction-blind-pairs.png
-      ├─ direction-blind-validation.json
-      ├─ direction-blind-verdicts-1.json
-      ├─ direction-blind-verdicts-2.json
-      ├─ direction-blind-verdicts-3.json
-      ├─ direction-blind-verdicts.json
-      ├─ direction-semantics.json
-      ├─ final-visual-qa.txt
-      ├─ look-continuity.json
-      ├─ look-directions.png
-      ├─ look-mechanics.md
-      ├─ previews/
-      │  ├─ failed.gif
-      │  ├─ idle.gif
-      │  ├─ jumping.gif
-      │  ├─ review.gif
-      │  ├─ running-left.gif
-      │  ├─ running-right.gif
-      │  ├─ running.gif
-      │  ├─ waiting.gif
-      │  └─ waving.gif
-      ├─ repository-validation.json
-      ├─ review.json
-      ├─ standard-visual-qa.txt
-      └─ validation-extended.json
+   └─ images/
+      └─ preview/
+         └─ preview.png
 ```
 
 The `tmp/` directory and `.venv/` are intentionally excluded from version control. Keep API keys and relay configuration only under `tmp/private/`; never commit them.
 
 ## ✅ Validation
 
-The packaged WebP is RGBA, exactly `1536x2288`, and declares `spriteVersionNumber: 2`. Deterministic v2 validation, chroma cleanup, three isolated blind-direction reviews, labeled direction semantics, continuity metrics, and final visual QA are retained under `docs/qa/`.
+The packaged WebP is RGBA, exactly `1536x2288`, and declares `spriteVersionNumber: 2`.

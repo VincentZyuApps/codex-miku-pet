@@ -11,19 +11,21 @@ MikuStage 是一款根据所提供的初音未来角色参考形象制作的同�
 
 ![MikuStage Codex Pets 精灵图集](pets/mikustage/spritesheet.webp)
 
+![MikuStage 在 Codex 中运行](docs/images/preview/preview.png)
+
 ## ✨ 功能特性
 
 - Codex Pets v2 精灵格式喵
 - 8 列 11 行，每个单元格为 `192x208` 喵
 - 包含待机、向右/向左移动、挥手、跳跃、失败、等待、工作和审查动画喵
 - 包含 16 个顺时针观察方向喵
-- 提供确定性图集、透明度、方向盲测、连续性和视觉 QA 产物喵
+- 已验证 RGBA 精灵图集，包含完整动画和观察方向覆盖喵
 
 ## 📦 安装
 
-### 💻 PowerShell
+### Windows（PowerShell）
 
-请在仓库根目录运行以下命令喵：
+请在仓库根目录运行：
 
 ```powershell
 $target = Join-Path $env:USERPROFILE '.codex\pets\mikustage'
@@ -31,22 +33,29 @@ New-Item -ItemType Directory -Force -Path $target | Out-Null
 Copy-Item -Force 'pets\mikustage\pet.json', 'pets\mikustage\spritesheet.webp' -Destination $target
 ```
 
-### 🛠️ 手动安装
+### macOS（终端）
 
-将完整的 `pets\mikustage` 目录复制到以下位置喵：
+请在仓库根目录运行：
 
-```text
-%USERPROFILE%\.codex\pets\mikustage
+```bash
+target="$HOME/.codex/pets/mikustage"
+mkdir -p "$target"
+cp pets/mikustage/pet.json pets/mikustage/spritesheet.webp "$target/"
 ```
 
-安装目录必须同时包含以下两个文件喵：
+### Linux（终端）
 
-```text
-%USERPROFILE%\.codex\pets\mikustage\pet.json
-%USERPROFILE%\.codex\pets\mikustage\spritesheet.webp
+请在仓库根目录运行相同的 POSIX shell 命令：
+
+```bash
+target="$HOME/.codex/pets/mikustage"
+mkdir -p "$target"
+cp pets/mikustage/pet.json pets/mikustage/spritesheet.webp "$target/"
 ```
 
-打开 **Settings > Pets**，选择 **Refresh**，然后选择 **MikuStage** 喵。如有需要，可使用 `/pet` 或 **Wake Pet** 命令唤醒它喵。自定义宠物存储在本地，不会自动同步到 Web 应用喵。
+### 选择 MikuStage
+
+在 macOS 或 Windows 中，打开 **Settings > Pets**，选择 **Refresh**，再选择 **MikuStage**。需要时使用 `/pet` 或 **Show pet**。在 Linux 中，启动交互式 Codex CLI 会话并运行 `/pets mikustage`。终端宠物需要支持 Kitty 图形协议或 Sixel，且不支持 tmux 和 Zellij。自定义宠物仅保存在本机，不会自动同步到 ChatGPT 网页版。
 
 ## 🗑️ 卸载
 
@@ -71,38 +80,13 @@ Copy-Item -Force 'pets\mikustage\pet.json', 'pets\mikustage\spritesheet.webp' -D
 └─ docs/
    ├─ assets/
    │  └─ mikustage-canonical.png
-   └─ qa/
-      ├─ chroma-despill-extended.json
-      ├─ contact-sheet-extended.png
-      ├─ direction-blind-pairs.png
-      ├─ direction-blind-validation.json
-      ├─ direction-blind-verdicts-1.json
-      ├─ direction-blind-verdicts-2.json
-      ├─ direction-blind-verdicts-3.json
-      ├─ direction-blind-verdicts.json
-      ├─ direction-semantics.json
-      ├─ final-visual-qa.txt
-      ├─ look-continuity.json
-      ├─ look-directions.png
-      ├─ look-mechanics.md
-      ├─ previews/
-      │  ├─ failed.gif
-      │  ├─ idle.gif
-      │  ├─ jumping.gif
-      │  ├─ review.gif
-      │  ├─ running-left.gif
-      │  ├─ running-right.gif
-      │  ├─ running.gif
-      │  ├─ waiting.gif
-      │  └─ waving.gif
-      ├─ repository-validation.json
-      ├─ review.json
-      ├─ standard-visual-qa.txt
-      └─ validation-extended.json
+   └─ images/
+      └─ preview/
+         └─ preview.png
 ```
 
 `tmp/` 目录和 `.venv/` 已有意从版本控制中排除喵。请仅将 API 密钥与中转配置保存在 `tmp/private/` 下，切勿提交这些文件喵。
 
 ## ✅ 验证
 
-打包后的 WebP 为 RGBA 格式，尺寸严格为 `1536x2288`，并声明了 `spriteVersionNumber: 2` 喵。确定性 v2 验证、色键清理、三次独立方向盲测、带标签的方向语义、连续性指标和最终视觉 QA 均保存在 `docs/qa/` 下喵。
+打包后的 WebP 为 RGBA 格式，尺寸严格为 `1536x2288`，并声明了 `spriteVersionNumber: 2` 喵。
